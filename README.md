@@ -21,8 +21,8 @@ Estudiante de **Ingeniería de Sistemas** apasionado por la tecnología, el desa
 ## 📊 Estadísticas de GitHub
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=gersonpadilla-sys&show_icons=true&theme=tokyonight&hide_border=true&locale=es" alt="Estadísticas de GitHub" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=gersonpadilla-sys&layout=compact&theme=tokyonight&hide_border=true&locale=es" alt="Lenguajes más usados" />
+  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=gersonpadilla-sys&theme=tokyonight" alt="Estadísticas de GitHub" />
+  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=gersonpadilla-sys&theme=tokyonight" alt="Lenguajes más usados" />
 </p>
 
 <p align="center">
