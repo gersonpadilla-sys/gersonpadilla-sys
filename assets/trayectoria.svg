@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="230" viewBox="0 0 1280 230">
+  <style>
+    text { font-family: 'Segoe UI', -apple-system, Helvetica, Arial, sans-serif; }
+    .track { stroke-dasharray: 500; stroke-dashoffset: 500; animation: draw 1.6s ease-out forwards; }
+    @keyframes draw { to { stroke-dashoffset: 0; } }
+    .n { opacity: 0; animation: in .7s ease-out forwards; }
+    .n1 { animation-delay: .3s; } .n2 { animation-delay: .8s; } .n3 { animation-delay: 1.3s; }
+    @keyframes in { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: translateY(0); } }
+  </style>
+  <rect x="0.5" y="0.5" width="1279" height="229" rx="16" fill="#0d1117" stroke="#30363d"/>
+
+  <line x1="140" y1="70" x2="1140" y2="70" stroke="#30363d" stroke-width="2" stroke-dasharray="6 6"/>
+  <line class="track" x1="140" y1="70" x2="640" y2="70" stroke="#2f81f7" stroke-width="2"/>
+
+  <g class="n n1">
+    <circle cx="240" cy="70" r="9" fill="#0d1117" stroke="#2f81f7" stroke-width="3"/>
+    <circle cx="240" cy="70" r="3.5" fill="#2f81f7"/>
+    <text x="240" y="115" text-anchor="middle" font-size="13" font-weight="600" fill="#2f81f7" letter-spacing="2">FORMACIÓN · EN CURSO</text>
+    <text x="240" y="145" text-anchor="middle" font-size="19" font-weight="600" fill="#e6edf3">Ingeniería de Sistemas</text>
+    <text x="240" y="172" text-anchor="middle" font-size="15" fill="#8b949e">UNTRM · Chachapoyas, Amazonas</text>
+  </g>
+
+  <g class="n n2">
+    <circle cx="640" cy="70" r="9" fill="#0d1117" stroke="#2f81f7" stroke-width="3"/>
+    <circle cx="640" cy="70" r="3.5" fill="#2f81f7"/>
+    <text x="640" y="115" text-anchor="middle" font-size="13" font-weight="600" fill="#2f81f7" letter-spacing="2">ENFOQUE ACTUAL</text>
+    <text x="640" y="145" text-anchor="middle" font-size="19" font-weight="600" fill="#e6edf3">Desarrollo web y bases de datos</text>
+    <text x="640" y="172" text-anchor="middle" font-size="15" fill="#8b949e">Java · JavaScript · React · SQL</text>
+  </g>
+
+  <g class="n n3">
+    <circle cx="1040" cy="70" r="9" fill="#0d1117" stroke="#8b949e" stroke-width="3" stroke-dasharray="4 3"/>
+    <text x="1040" y="115" text-anchor="middle" font-size="13" font-weight="600" fill="#8b949e" letter-spacing="2">OBJETIVO</text>
+    <text x="1040" y="145" text-anchor="middle" font-size="19" font-weight="600" fill="#e6edf3">Prácticas profesionales</text>
+    <text x="1040" y="172" text-anchor="middle" font-size="15" fill="#8b949e">Desarrollo de software</text>
+  </g>
+</svg>
