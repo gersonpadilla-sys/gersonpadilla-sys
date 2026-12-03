@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="288" viewBox="0 0 1280 288">
+  <style>
+    .card { opacity:0; animation: in .6s ease-out forwards; }
+    @keyframes in { from{opacity:0;transform:translateY(12px)} to{opacity:1;transform:none} }
+  </style>
+  <rect x=".5" y=".5" width="1279" height="287" rx="18" fill="#0a0f1c" stroke="#1f2a44"/>
+  <g class="card" style="animation-delay:0.00s">
+    <rect x="30.0" y="30" width="228" height="104" rx="14" fill="#0f1729" stroke="#1f2a44"/>
+    <rect x="30.0" y="30" width="228" height="104" rx="14" fill="none" stroke="#ED8B00" stroke-width="2" opacity="0">
+      <animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;0.000;0.050;0.200;1" dur="6.0s" repeatCount="indefinite"/></rect>
+    <circle cx="60.0" cy="66" r="9" fill="#ED8B00"><animate attributeName="r" values="9;9;12;9;9" keyTimes="0;0.000;0.050;0.150;1" dur="6.0s" repeatCount="indefinite"/></circle>
+    <circle cx="60.0" cy="66" r="16" fill="#ED8B00" opacity=".15"/>
+    <text x="86.0" y="72" font-size="19" font-weight="600" fill="#e6edf3" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif">Java</text>
+    <text x="52.0" y="110" font-size="13" fill="#8b949e" letter-spacing="1" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif">LENGUAJE</text>
+  </g><g class="card" style="animation-delay:0.08s">
+    <rect x="278.0" y="30" width="228" height="104" rx="14" fill="#0f1729" stroke="#1f2a44"/>
+    <rect x="278.0" y="30" width="228" height="104" rx="14" fill="none" stroke="#F7DF1E" stroke-width="2" opacity="0">
+      <animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;0.100;0.150;0.300;1" dur="6.0s" repeatCount="indefinite"/></rect>
+    <circle cx="308.0" cy="66" r="9" fill="#F7DF1E"><animate attributeName="r" values="9;9;12;9;9" keyTimes="0;0.100;0.150;0.250;1" dur="6.0s" repeatCount="indefinite"/></circle>
+    <circle cx="308.0" cy="66" r="16" fill="#F7DF1E" opacity=".15"/>
+    <text x="334.0" y="72" font-size="19" font-weight="600" fill="#e6edf3" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif">JavaScript</text>
+    <text x="300.0" y="110" font-size="13" fill="#8b949e" letter-spacing="1" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif">LENGUAJE</text>
+  </g><g class="card" style="animation-delay:0.16s">
+    <rect x="526.0" y="30" width="228" height="104" rx="14" fill="#0f1729" stroke="#1f2a44"/>
+    <rect x="526.0" y="30" width="228" height="104" rx="14" fill="none" stroke="#4479A1" stroke-width="2" opacity="0">
+      <animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;0.200;0.250;0.400;1" dur="6.0s" repeatCount="indefinite"/></rect>
+    <circle cx="556.0" cy="66" r="9" fill="#4479A1"><animate attributeName="r" values="9;9;12;9;9" keyTimes="0;0.200;0.250;0.350;1" dur="6.0s" repeatCount="indefinite"/></circle>
+    <circle cx="556.0" cy="66" r="16" fill="#4479A1" opacity=".15"/>
+    <text x="582.0" y="72" font-size="19" font-weight="600" fill="#e6edf3" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif">SQL</text>
+    <text x="548.0" y="110" font-size="13" fill="#8b949e" letter-spacing="1" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif">LENGUAJE</text>
+  </g><g class="card" style="animation-delay:0.24s">
+    <rect x="774.0" y="30" width="228" height="104" rx="14" fill="#0f1729" stroke="#1f2a44"/>
+    <rect x="774.0" y="30" width="228" height="104" rx="14" fill="none" stroke="#61DAFB" stroke-width="2" opacity="0">
+      <animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;0.300;0.350;0.500;1" dur="6.0s" repeatCount="indefinite"/></rect>
+    <circle cx="804.0" cy="66" r="9" fill="#61DAFB"><animate attributeName="r" values="9;9;12;9;9" keyTimes="0;0.300;0.350;0.450;1" dur="6.0s" repeatCount="indefinite"/></circle>
+    <circle cx="804.0" cy="66" r="16" fill="#61DAFB" opacity=".15"/>
+    <text x="830.0" y="72" font-size="19" font-weight="600" fill="#e6edf3" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif">React</text>
+    <text x="796.0" y="110" font-size="13" fill="#8b949e" letter-spacing="1" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif">FRONTEND</text>
+  </g><g class="card" style="animation-delay:0.32s">
+    <rect x="1022.0" y="30" width="228" height="104" rx="14" fill="#0f1729" stroke="#1f2a44"/>
+    <rect x="1022.0" y="30" width="228" height="104" rx="14" fill="none" stroke="#E34F26" stroke-width="2" opacity="0">
+      <animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;0.400;0.450;0.600;1" dur="6.0s" repeatCount="indefinite"/></rect>
+    <circle cx="1052.0" cy="66" r="9" fill="#E34F26"><animate attributeName="r" values="9;9;12;9;9" keyTimes="0;0.400;0.450;0.550;1" dur="6.0s" repeatCount="indefinite"/></circle>
+    <circle cx="1052.0" cy="66" r="16" fill="#E34F26" opacity=".15"/>
+    <text x="1078.0" y="72" font-size="19" font-weight="600" fill="#e6edf3" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif">HTML5</text>
+    <text x="1044.0" y="110" font-size="13" fill="#8b949e" letter-spacing="1" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif">FRONTEND</text>
+  </g><g class="card" style="animation-delay:0.40s">
+    <rect x="30.0" y="154" width="228" height="104" rx="14" fill="#0f1729" stroke="#1f2a44"/>
+    <rect x="30.0" y="154" width="228" height="104" rx="14" fill="none" stroke="#1572B6" stroke-width="2" opacity="0">
+      <animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;0.500;0.550;0.700;1" dur="6.0s" repeatCount="indefinite"/></rect>
+    <circle cx="60.0" cy="190" r="9" fill="#1572B6"><animate attributeName="r" values="9;9;12;9;9" keyTimes="0;0.500;0.550;0.650;1" dur="6.0s" repeatCount="indefinite"/></circle>
+    <circle cx="60.0" cy="190" r="16" fill="#1572B6" opacity=".15"/>
+    <text x="86.0" y="196" font-size="19" font-weight="600" fill="#e6edf3" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif">CSS3</text>
+    <text x="52.0" y="234" font-size="13" fill="#8b949e" letter-spacing="1" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif">FRONTEND</text>
+  </g><g class="card" style="animation-delay:0.48s">
+    <rect x="278.0" y="154" width="228" height="104" rx="14" fill="#0f1729" stroke="#1f2a44"/>
+    <rect x="278.0" y="154" width="228" height="104" rx="14" fill="none" stroke="#00a3d9" stroke-width="2" opacity="0">
+      <animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;0.600;0.650;0.800;1" dur="6.0s" repeatCount="indefinite"/></rect>
+    <circle cx="308.0" cy="190" r="9" fill="#00a3d9"><animate attributeName="r" values="9;9;12;9;9" keyTimes="0;0.600;0.650;0.750;1" dur="6.0s" repeatCount="indefinite"/></circle>
+    <circle cx="308.0" cy="190" r="16" fill="#00a3d9" opacity=".15"/>
+    <text x="334.0" y="196" font-size="19" font-weight="600" fill="#e6edf3" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif">MySQL</text>
+    <text x="300.0" y="234" font-size="13" fill="#8b949e" letter-spacing="1" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif">BASE DE DATOS</text>
+  </g><g class="card" style="animation-delay:0.56s">
+    <rect x="526.0" y="154" width="228" height="104" rx="14" fill="#0f1729" stroke="#1f2a44"/>
+    <rect x="526.0" y="154" width="228" height="104" rx="14" fill="none" stroke="#F05032" stroke-width="2" opacity="0">
+      <animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;0.700;0.750;0.900;1" dur="6.0s" repeatCount="indefinite"/></rect>
+    <circle cx="556.0" cy="190" r="9" fill="#F05032"><animate attributeName="r" values="9;9;12;9;9" keyTimes="0;0.700;0.750;0.850;1" dur="6.0s" repeatCount="indefinite"/></circle>
+    <circle cx="556.0" cy="190" r="16" fill="#F05032" opacity=".15"/>
+    <text x="582.0" y="196" font-size="19" font-weight="600" fill="#e6edf3" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif">Git</text>
+    <text x="548.0" y="234" font-size="13" fill="#8b949e" letter-spacing="1" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif">CONTROL DE VERSIONES</text>
+  </g><g class="card" style="animation-delay:0.64s">
+    <rect x="774.0" y="154" width="228" height="104" rx="14" fill="#0f1729" stroke="#1f2a44"/>
+    <rect x="774.0" y="154" width="228" height="104" rx="14" fill="none" stroke="#c9d1d9" stroke-width="2" opacity="0">
+      <animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;0.800;0.850;0.999;1" dur="6.0s" repeatCount="indefinite"/></rect>
+    <circle cx="804.0" cy="190" r="9" fill="#c9d1d9"><animate attributeName="r" values="9;9;12;9;9" keyTimes="0;0.800;0.850;0.950;1" dur="6.0s" repeatCount="indefinite"/></circle>
+    <circle cx="804.0" cy="190" r="16" fill="#c9d1d9" opacity=".15"/>
+    <text x="830.0" y="196" font-size="19" font-weight="600" fill="#e6edf3" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif">GitHub</text>
+    <text x="796.0" y="234" font-size="13" fill="#8b949e" letter-spacing="1" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif">COLABORACIÓN</text>
+  </g><g class="card" style="animation-delay:0.72s">
+    <rect x="1022.0" y="154" width="228" height="104" rx="14" fill="#0f1729" stroke="#1f2a44"/>
+    <rect x="1022.0" y="154" width="228" height="104" rx="14" fill="none" stroke="#007ACC" stroke-width="2" opacity="0">
+      <animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;0.900;0.950;0.999;1" dur="6.0s" repeatCount="indefinite"/></rect>
+    <circle cx="1052.0" cy="190" r="9" fill="#007ACC"><animate attributeName="r" values="9;9;12;9;9" keyTimes="0;0.900;0.950;1.050;1" dur="6.0s" repeatCount="indefinite"/></circle>
+    <circle cx="1052.0" cy="190" r="16" fill="#007ACC" opacity=".15"/>
+    <text x="1078.0" y="196" font-size="19" font-weight="600" fill="#e6edf3" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif">VS Code</text>
+    <text x="1044.0" y="234" font-size="13" fill="#8b949e" letter-spacing="1" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif">EDITOR</text>
+  </g>
+</svg>
