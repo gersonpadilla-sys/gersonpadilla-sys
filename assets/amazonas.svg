@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="280" viewBox="0 0 1280 280">
+  <style>
+    .water { stroke-dasharray: 10 14; animation: fall .9s linear infinite; }
+    .water2 { stroke-dasharray: 6 18; animation: fall 1.3s linear infinite; }
+    @keyframes fall { to { stroke-dashoffset: -24; } }
+    .mist { animation: mist 4s ease-in-out infinite; }
+    @keyframes mist { 0%,100%{opacity:.25} 50%{opacity:.55} }
+    .star { animation: tw 3s ease-in-out infinite; }
+    @keyframes tw { 0%,100%{opacity:.2} 50%{opacity:1} }
+    .cloud { animation: move 40s linear infinite; }
+    @keyframes move { from{transform:translateX(-200px)} to{transform:translateX(1400px)} }
+    .ff { animation: tw 2.6s ease-in-out infinite; }
+  </style>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0d1117"/>
+      <stop offset="1" stop-color="#2a1a55"/>
+    </linearGradient>
+    <linearGradient id="fade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0d1117" stop-opacity="1"/>
+      <stop offset="0.25" stop-color="#0d1117" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="1280" height="280" fill="url(#sky)"/>
+
+  <!-- estrellas -->
+  <g fill="#ffffff">
+    <circle class="star" cx="120" cy="60" r="1.5"/>
+    <circle class="star" cx="260" cy="40" r="1.2" style="animation-delay:1s"/>
+    <circle class="star" cx="430" cy="75" r="1.4" style="animation-delay:2s"/>
+    <circle class="star" cx="640" cy="35" r="1.6" style="animation-delay:.5s"/>
+    <circle class="star" cx="820" cy="65" r="1.2" style="animation-delay:1.5s"/>
+    <circle class="star" cx="1010" cy="45" r="1.5" style="animation-delay:2.5s"/>
+    <circle class="star" cx="1180" cy="80" r="1.3" style="animation-delay:.8s"/>
+  </g>
+  <!-- luna -->
+  <mask id="moon"><rect width="1280" height="280" fill="#fff"/><circle cx="1129" cy="64" r="18" fill="#000"/></mask>
+  <circle cx="1120" cy="70" r="20" fill="#e6edf3" opacity="0.85" mask="url(#moon)"/>
+
+  <!-- nube -->
+  <g class="cloud" fill="#ffffff" opacity="0.06">
+    <ellipse cx="0" cy="100" rx="90" ry="14"/>
+    <ellipse cx="40" cy="92" rx="50" ry="12"/>
+  </g>
+
+  <!-- cordillera lejana -->
+  <path d="M0 190 L90 140 L170 175 L260 110 L360 170 L450 125 L540 180 L620 150 L700 185 L800 120 L900 170 L990 130 L1090 175 L1180 135 L1280 165 L1280 280 L0 280Z" fill="#2b2160"/>
+
+  <!-- catarata de Gocta: acantilado + agua -->
+  <path d="M720 280 L748 150 L775 112 L800 98 L835 95 L862 115 L888 160 L910 280Z" fill="#1d1645"/>
+  <path d="M806 100 Q812 98 824 102 L828 250 L800 250Z" fill="#a5d6ff" opacity="0.18"/>
+  <line x1="814" y1="100" x2="814" y2="250" stroke="#a5d6ff" stroke-width="7" opacity="0.35" stroke-linecap="round"/>
+  <line class="water" x1="812" y1="100" x2="812" y2="250" stroke="#a5d6ff" stroke-width="5" stroke-linecap="round"/>
+  <line class="water2" x1="820" y1="104" x2="820" y2="250" stroke="#e6f4ff" stroke-width="2.5" stroke-linecap="round" opacity="0.8"/>
+  <ellipse class="mist" cx="816" cy="252" rx="40" ry="9" fill="#a5d6ff"/>
+
+  <!-- cerro y fortaleza de Kuélap -->
+  <path d="M220 280 L250 215 L330 195 L470 200 L540 225 L560 280Z" fill="#1d1645"/>
+  <g fill="#3a2d7a">
+    <rect x="285" y="168" width="200" height="34" rx="2"/>
+    <rect x="300" y="152" width="40" height="18"/>
+    <rect x="420" y="156" width="36" height="14"/>
+  </g>
+  <!-- patrón de rombos de Kuélap -->
+  <g stroke="#bc8cff" stroke-width="1.6" fill="none" opacity="0.7">
+    <path d="M305 185 l8 -7 l8 7 l-8 7z M335 185 l8 -7 l8 7 l-8 7z M365 185 l8 -7 l8 7 l-8 7z M395 185 l8 -7 l8 7 l-8 7z M425 185 l8 -7 l8 7 l-8 7z M455 185 l8 -7 l8 7 l-8 7z"/>
+  </g>
+
+  <!-- selva cercana -->
+  <path d="M0 240 Q40 215 80 238 Q120 210 165 236 Q210 214 250 240 Q300 220 345 242 Q395 218 440 240 Q490 222 535 244 Q590 220 640 242 Q690 224 735 244 Q790 228 840 246 Q890 222 940 242 Q990 220 1040 240 Q1090 216 1140 238 Q1190 220 1240 240 Q1260 230 1280 236 L1280 280 L0 280Z" fill="#120d2e"/>
+
+  <!-- luciérnagas -->
+  <g fill="#e3ff8a">
+    <circle class="ff" cx="140" cy="226" r="2"/>
+    <circle class="ff" cx="600" cy="230" r="2" style="animation-delay:1s"/>
+    <circle class="ff" cx="980" cy="224" r="2" style="animation-delay:.5s"/>
+    <circle class="ff" cx="1160" cy="228" r="2" style="animation-delay:1.6s"/>
+  </g>
+
+  <rect width="1280" height="280" fill="url(#fade)"/>
+
+  <text x="640" y="268" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" fill="#c9d1d9">Programando desde <tspan fill="#bc8cff" font-weight="700">Amazonas, Perú</tspan> · Kuélap · Gocta · Chachapoyas</text>
+</svg>
