@@ -1,4 +1,21 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320">
+  <style>
+    .sub { opacity: 0; animation: cycle 12s infinite; }
+    .s2 { animation-delay: 4s; }
+    .s3 { animation-delay: 8s; }
+    @keyframes cycle { 0%{opacity:0;transform:translateY(8px)} 4%{opacity:1;transform:translateY(0)} 30%{opacity:1;transform:translateY(0)} 34%{opacity:0;transform:translateY(-8px)} 100%{opacity:0} }
+    .cursor { animation: blink 1s steps(1) infinite; }
+    @keyframes blink { 50% { opacity: 0; } }
+    .ff { animation: glow 4s ease-in-out infinite, drift 9s ease-in-out infinite alternate; }
+    @keyframes glow { 0%,100%{opacity:.15} 50%{opacity:.9} }
+    @keyframes drift { from{transform:translate(0,0)} to{transform:translate(18px,-22px)} }
+    .bar { animation: grow 2.4s ease-out forwards; transform-origin: 80px 206px; transform: scaleX(0); }
+    @keyframes grow { to { transform: scaleX(1); } }
+    .name { animation: rise 1.2s ease-out both; }
+    @keyframes rise { from{opacity:0;transform:translateY(14px)} to{opacity:1;transform:translateY(0)} }
+    .ring { animation: pulse 6s ease-in-out infinite; transform-origin: 1090px 160px; }
+    @keyframes pulse { 0%,100%{transform:scale(1)} 50%{transform:scale(1.08)} }
+  </style>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#0d1117"/>
@@ -15,13 +32,34 @@
   </defs>
   <rect width="1280" height="320" fill="url(#bg)"/>
   <rect width="1280" height="320" fill="url(#grid)"/>
-  <circle cx="1090" cy="160" r="190" fill="#bc8cff" opacity="0.10"/>
-  <circle cx="1090" cy="160" r="120" fill="#58a6ff" opacity="0.10"/>
+  <g class="ring">
+    <circle cx="1090" cy="160" r="190" fill="#bc8cff" opacity="0.10"/>
+    <circle cx="1090" cy="160" r="120" fill="#58a6ff" opacity="0.10"/>
+  </g>
 
-  <text x="80" y="118" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="26" fill="#8b949e">Hola, soy</text>
-  <text x="80" y="182" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="64" font-weight="700" fill="#ffffff">Gerson Padilla</text>
-  <rect x="80" y="204" width="120" height="5" rx="2.5" fill="url(#accent)"/>
-  <text x="80" y="252" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="30" font-weight="600" fill="url(#accent)">Estudiante de Ingeniería de Sistemas</text>
+  <!-- luciérnagas -->
+  <g fill="#e3ff8a">
+    <circle class="ff" cx="620" cy="70" r="2.5" style="animation-delay:0s,0s"/>
+    <circle class="ff" cx="700" cy="250" r="2" style="animation-delay:1.3s,2s"/>
+    <circle class="ff" cx="780" cy="120" r="3" style="animation-delay:2.1s,1s"/>
+    <circle class="ff" cx="540" cy="290" r="2" style="animation-delay:.7s,3s"/>
+    <circle class="ff" cx="840" cy="280" r="2.5" style="animation-delay:3s,.5s"/>
+    <circle class="ff" cx="460" cy="40" r="2" style="animation-delay:1.8s,4s"/>
+    <circle class="ff" cx="1240" cy="40" r="2.5" style="animation-delay:2.6s,1.5s"/>
+    <circle class="ff" cx="1250" cy="290" r="2" style="animation-delay:.4s,2.5s"/>
+  </g>
+
+  <g class="name">
+    <text x="80" y="118" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="26" fill="#8b949e">Hola, soy</text>
+    <text x="80" y="182" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="64" font-weight="700" fill="#ffffff">Gerson Padilla</text>
+  </g>
+  <rect class="bar" x="80" y="204" width="120" height="5" rx="2.5" fill="url(#accent)"/>
+
+  <g font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="30" font-weight="600" fill="url(#accent)">
+    <text class="sub s1" x="80" y="252">Estudiante de Ingeniería de Sistemas</text>
+    <text class="sub s2" x="80" y="252">Java · JavaScript · React · SQL</text>
+    <text class="sub s3" x="80" y="252">Programando desde Amazonas, Perú</text>
+  </g>
 
   <g font-family="Consolas, 'Courier New', monospace" font-size="22">
     <rect x="890" y="70" width="320" height="180" rx="14" fill="#0d1117" fill-opacity="0.85" stroke="#30363d"/>
@@ -32,5 +70,6 @@
     <text x="932" y="172" xml:space="preserve"><tspan fill="#79c0ff">aprendiendo</tspan><tspan fill="#c9d1d9">: </tspan><tspan fill="#a5d6ff">true</tspan><tspan fill="#c9d1d9">,</tspan></text>
     <text x="932" y="204" xml:space="preserve"><tspan fill="#79c0ff">café</tspan><tspan fill="#c9d1d9">: </tspan><tspan fill="#a5d6ff">"∞"</tspan></text>
     <text x="912" y="236" fill="#c9d1d9">};</text>
+    <rect class="cursor" x="942" y="219" width="12" height="22" fill="#bc8cff"/>
   </g>
 </svg>
