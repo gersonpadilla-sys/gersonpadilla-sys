@@ -50,5 +50,8 @@ Soy estudiante de **Ingeniería de Sistemas** en la Universidad Nacional Toribio
 
 <p align="center">
   <a href="https://www.linkedin.com/in/gerson-alvaro-padilla-rojas-b70187326"><img src="https://img.shields.io/badge/LinkedIn-Gerson%20Padilla-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0f1729" alt="LinkedIn" /></a>
+  <a href="https://www.youtube.com/@gersonpadilla-sys"><img src="https://img.shields.io/badge/YouTube-Gerson%20Padilla-FF0000?style=for-the-badge&logo=youtube&logoColor=white&labelColor=0f1729" alt="YouTube" /></a>
+  <a href="https://www.instagram.com/gersonpadilla.oficial/"><img src="https://img.shields.io/badge/Instagram-gersonpadilla.oficial-E4405F?style=for-the-badge&logo=instagram&logoColor=white&labelColor=0f1729" alt="Instagram" /></a>
+  <a href="https://www.facebook.com/profile.php?id=61597074572690"><img src="https://img.shields.io/badge/Facebook-Gerson%20Padilla-1877F2?style=for-the-badge&logo=facebook&logoColor=white&labelColor=0f1729" alt="Facebook" /></a>
   <a href="mailto:padillarojasgersonalvaro@gmail.com"><img src="https://img.shields.io/badge/Email-Escríbeme-2f81f7?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0f1729" alt="Email" /></a>
 </p>
