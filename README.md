@@ -4,6 +4,7 @@
 
 <p align="center">
   <a href="#sobre-mí"><img src="./assets/btn-sobre-mi.svg" alt="Sobre mí" height="46"></a>
+  <a href="#proyectos"><img src="./assets/btn-proyectos.svg" alt="Proyectos" height="46"></a>
   <a href="#tecnologías"><img src="./assets/btn-tecnologias.svg" alt="Tecnologías" height="46"></a>
   <a href="#trayectoria"><img src="./assets/btn-trayectoria.svg" alt="Trayectoria" height="46"></a>
   <a href="#contacto"><img src="./assets/btn-contacto.svg" alt="Contacto" height="46"></a>
@@ -12,6 +13,28 @@
 ## Sobre mí
 
 Soy estudiante de **Ingeniería de Sistemas** en la Universidad Nacional Toribio Rodríguez de Mendoza de Amazonas (UNTRM). Me enfoco en el **desarrollo web** y el **diseño de bases de datos**, y me gusta convertir lo que aprendo en proyectos reales. Estoy abierto a **prácticas profesionales** y a colaborar en proyectos de software.
+
+## Proyectos
+
+Sistemas completos que diseñé y desarrollé, publicados y funcionando. Haz clic en cada tarjeta para probar la demo en vivo.
+
+<p align="center">
+  <a href="https://sistemacreditotech.voltrape.workers.dev"><img src="./assets/proyecto-voltra.svg" alt="VOLTRA — Tienda online y CRM de créditos para celulares y laptops en Perú. Next.js, TypeScript, Prisma, PostgreSQL y Cloudflare." width="49%"></a>
+  <a href="https://sistema-vestidos.pages.dev"><img src="./assets/proyecto-velura.svg" alt="Velura Atelier — Boutique de vestidos con probador virtual con IA. React, Vite, Supabase, MediaPipe y GSAP." width="49%"></a>
+</p>
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <b>🛒 VOLTRA</b> · <a href="https://sistemacreditotech.voltrape.workers.dev">sistemacreditotech.voltrape.workers.dev</a><br><br>
+      Tienda de celulares y laptops con venta al crédito para una tienda en Chachapoyas. El cliente simula sus cuotas y solicita el crédito en línea. El negocio gestiona clientes, ventas, cronogramas de pago, cobranza, caja, inventario, compras, garantías, comisiones y reportes desde un panel con permisos por rol. Incluye analítica de visitas por red social y un chat estilo WhatsApp.
+    </td>
+    <td width="50%" valign="top">
+      <b>👗 Velura Atelier</b> · <a href="https://sistema-vestidos.pages.dev">sistema-vestidos.pages.dev</a><br><br>
+      Boutique de vestidos de gala con un <b>probador virtual con IA</b>: detecta la pose de la clienta con MediaPipe y le prueba el vestido sobre su foto. El panel administra clientas, citas, cotizaciones, pedidos, ofertas, el embudo de ventas y los informes, y cuenta con un asistente de WhatsApp.
+    </td>
+  </tr>
+</table>
 
 ## Tecnologías
 
@@ -26,6 +49,17 @@ Soy estudiante de **Ingeniería de Sistemas** en la Universidad Nacional Toribio
     <td align="center" width="96"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" width="48" height="48" alt="Git" /><br><sub><b>Git</b></sub></td>
     <td align="center" width="96"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/github/ffffff" /><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg" width="48" height="48" alt="GitHub" /></picture><br><sub><b>GitHub</b></sub></td>
     <td align="center" width="96"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg" width="48" height="48" alt="VS Code" /><br><sub><b>VS Code</b></sub></td>
+  </tr>
+  <tr>
+    <td align="center" width="96"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" width="48" height="48" alt="TypeScript" /><br><sub><b>TypeScript</b></sub></td>
+    <td align="center" width="96"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/nextdotjs/ffffff" /><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nextjs/nextjs-original.svg" width="48" height="48" alt="Next.js" /></picture><br><sub><b>Next.js</b></sub></td>
+    <td align="center" width="96"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original.svg" width="48" height="48" alt="Tailwind CSS" /><br><sub><b>Tailwind</b></sub></td>
+    <td align="center" width="96"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vitejs/vitejs-original.svg" width="48" height="48" alt="Vite" /><br><sub><b>Vite</b></sub></td>
+    <td align="center" width="96"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" width="48" height="48" alt="PostgreSQL" /><br><sub><b>PostgreSQL</b></sub></td>
+    <td align="center" width="96"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/prisma/ffffff" /><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/prisma/prisma-original.svg" width="48" height="48" alt="Prisma" /></picture><br><sub><b>Prisma</b></sub></td>
+    <td align="center" width="96"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/supabase/supabase-original.svg" width="48" height="48" alt="Supabase" /><br><sub><b>Supabase</b></sub></td>
+    <td align="center" width="96"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cloudflare/cloudflare-original.svg" width="48" height="48" alt="Cloudflare" /><br><sub><b>Cloudflare</b></sub></td>
+    <td align="center" width="96"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" width="48" height="48" alt="Node.js" /><br><sub><b>Node.js</b></sub></td>
   </tr>
 </table>
 
