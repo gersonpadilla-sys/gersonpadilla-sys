@@ -19,19 +19,26 @@ Soy estudiante de **Ingeniería de Sistemas** en la Universidad Nacional Toribio
 Sistemas completos que diseñé y desarrollé, publicados y funcionando. Haz clic en cada tarjeta para probar la demo en vivo.
 
 <p align="center">
-  <a href="https://sistemacreditotech.voltrape.workers.dev"><img src="./assets/proyecto-voltra.svg" alt="VOLTRA — Tienda online y CRM de créditos para celulares y laptops en Perú. Next.js, TypeScript, Prisma, PostgreSQL y Cloudflare." width="49%"></a>
+  <a href="https://sistemacreditotech.amazonasstays.workers.dev"><img src="./assets/proyecto-voltra.svg" alt="VOLTRA — Tienda online y CRM de créditos para celulares y laptops en Perú. Next.js, TypeScript, Prisma, PostgreSQL y Cloudflare." width="49%"></a>
   <a href="https://sistema-vestidos.pages.dev"><img src="./assets/proyecto-velura.svg" alt="Velura Atelier — Boutique de vestidos con probador virtual con IA. React, Vite, Supabase, MediaPipe y GSAP." width="49%"></a>
+  <a href="https://amazonas-stays.amazonasstays.workers.dev"><img src="./assets/proyecto-amazonas.svg" alt="AMAZONAS STAYS — Plataforma de reservas de hoteles y experiencias en Amazonas, Perú. JavaScript, Cloudflare Workers, Neon (PostgreSQL) y R2." width="49%"></a>
 </p>
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <b>🛒 VOLTRA</b> · <a href="https://sistemacreditotech.voltrape.workers.dev">sistemacreditotech.voltrape.workers.dev</a><br><br>
+      <b>🛒 VOLTRA</b> · <a href="https://sistemacreditotech.amazonasstays.workers.dev">sistemacreditotech.amazonasstays.workers.dev</a><br><br>
       Tienda de celulares y laptops con venta al crédito para una tienda en Chachapoyas. El cliente simula sus cuotas y solicita el crédito en línea. El negocio gestiona clientes, ventas, cronogramas de pago, cobranza, caja, inventario, compras, garantías, comisiones y reportes desde un panel con permisos por rol. Incluye analítica de visitas por red social y un chat estilo WhatsApp.
     </td>
     <td width="50%" valign="top">
       <b>👗 Velura Atelier</b> · <a href="https://sistema-vestidos.pages.dev">sistema-vestidos.pages.dev</a><br><br>
       Boutique de vestidos de gala con un <b>probador virtual con IA</b>: detecta la pose de la clienta con MediaPipe y le prueba el vestido sobre su foto. El panel administra clientas, citas, cotizaciones, pedidos, ofertas, el embudo de ventas y los informes, y cuenta con un asistente de WhatsApp.
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <b>🌿 AMAZONAS STAYS</b> · <a href="https://amazonas-stays.amazonasstays.workers.dev">amazonas-stays.amazonasstays.workers.dev</a><br><br>
+      Plataforma de reservas de hoteles y experiencias en Amazonas. El huésped elige su habitación, la unidad queda bloqueada mientras paga en línea y consulta su reserva con un código, sin crear cuenta. Cada alojamiento tiene recorrido 360° y plano 3D. El hotel gestiona tarifas por temporada, inventario, fotos, promociones, opiniones y su equipo con permisos por rol, y la administración general controla comisiones, reembolsos y auditoría. Los paneles se pueden probar en una <a href="https://amazonas-stays.amazonasstays.workers.dev/demo">demo aislada</a>.
     </td>
   </tr>
 </table>

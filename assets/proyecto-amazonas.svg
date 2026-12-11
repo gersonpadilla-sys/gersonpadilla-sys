@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="380" viewBox="0 0 640 380">
+  <style>
+    .t{font-family:'Segoe UI',-apple-system,Helvetica,Arial,sans-serif}
+    .r{opacity:0;animation:in .6s ease-out forwards}
+    @keyframes in{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+  </style>
+  <defs>
+    <linearGradient id="a" x1="0" x2="1"><stop offset="0" stop-color="#3fb950"/><stop offset="1" stop-color="#d9c08a"/></linearGradient>
+    <radialGradient id="g" cx="1" cy="0" r="1"><stop offset="0" stop-color="#3fb950" stop-opacity=".22"/><stop offset="1" stop-color="#3fb950" stop-opacity="0"/></radialGradient>
+    <clipPath id="c"><rect x="1" y="1" width="638" height="378" rx="18"/></clipPath>
+  </defs>
+  <g clip-path="url(#c)">
+    <rect width="640" height="380" fill="#0a0f1c"/>
+    <rect width="640" height="380" fill="url(#g)"/>
+    <rect width="640" height="4" fill="url(#a)"/>
+  </g>
+  <rect x=".5" y=".5" width="639" height="379" rx="18" fill="none" stroke="#1f2a44"/>
+  <text class="t r" x="32" y="46" font-size="13" font-weight="600" letter-spacing="2" fill="#3fb950">PLATAFORMA DE RESERVAS · AMAZONAS</text>
+  <text class="t r" x="32" y="86" font-size="34" font-weight="700" fill="#e6edf3" style="animation-delay:.1s">AMAZONAS STAYS</text>
+  <text class="t r" x="32" y="114" font-size="16" fill="#8b949e" style="animation-delay:.2s">Hoteles y experiencias en Amazonas, Perú</text>
+  <g class="t" font-size="15" fill="#c9d1d9">
+    <g class="r" style="animation-delay:.3s"><circle cx="38" cy="150" r="4" fill="#3fb950"/><text x="52" y="155">Reservas por habitación con bloqueo y pago en línea</text></g>
+    <g class="r" style="animation-delay:.4s"><circle cx="38" cy="180" r="4" fill="#3fb950"/><text x="52" y="185">Recorridos 360° y plano 3D de cada alojamiento</text></g>
+    <g class="r" style="animation-delay:.5s"><circle cx="38" cy="210" r="4" fill="#3fb950"/><text x="52" y="215">Panel del hotel por roles: tarifas, inventario y equipo</text></g>
+    <g class="r" style="animation-delay:.6s"><circle cx="38" cy="240" r="4" fill="#3fb950"/><text x="52" y="245">Administración: comisiones, reembolsos y auditoría</text></g>
+  </g>
+  <g class="t r" font-size="13" font-weight="600" style="animation-delay:.7s"><rect x="32" y="268" width="102" height="28" rx="14" fill="#0f1729" stroke="#3fb950" stroke-opacity=".55"/><text x="43" y="287" fill="#e6edf3">JavaScript</text><rect x="142" y="268" width="152" height="28" rx="14" fill="#0f1729" stroke="#3fb950" stroke-opacity=".55"/><text x="153" y="287" fill="#e6edf3">Cloudflare Workers</text><rect x="302" y="268" width="58" height="28" rx="14" fill="#0f1729" stroke="#3fb950" stroke-opacity=".55"/><text x="313" y="287" fill="#e6edf3">Neon</text><rect x="368" y="268" width="102" height="28" rx="14" fill="#0f1729" stroke="#3fb950" stroke-opacity=".55"/><text x="379" y="287" fill="#e6edf3">PostgreSQL</text><rect x="478" y="268" width="40" height="28" rx="14" fill="#0f1729" stroke="#3fb950" stroke-opacity=".55"/><text x="489" y="287" fill="#e6edf3">R2</text></g>
+  <g class="r" style="animation-delay:.8s">
+    <rect x="32" y="318" width="210" height="38" rx="10" fill="url(#a)"/>
+    <text class="t" x="52" y="342" font-size="15" font-weight="700" fill="#0a0f1c">Ver demo en vivo</text>
+    <path d="M214 331 l6 6 l-6 6" fill="none" stroke="#0a0f1c" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><animateTransform attributeName="transform" type="translate" values="0 0;3 0;0 0" dur="1.6s" repeatCount="indefinite"/></path>
+    <text class="t" x="258" y="342" font-size="13" fill="#6e7681">amazonas-stays.amazonasstays.workers.dev</text>
+  </g>
+</svg>

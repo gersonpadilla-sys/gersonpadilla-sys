@@ -29,6 +29,6 @@
     <rect x="32" y="318" width="210" height="38" rx="10" fill="url(#a)"/>
     <text class="t" x="52" y="342" font-size="15" font-weight="700" fill="#0a0f1c">Ver demo en vivo</text>
     <path d="M214 331 l6 6 l-6 6" fill="none" stroke="#0a0f1c" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><animateTransform attributeName="transform" type="translate" values="0 0;3 0;0 0" dur="1.6s" repeatCount="indefinite"/></path>
-    <text class="t" x="258" y="342" font-size="13" fill="#6e7681">sistemacreditotech.voltrape.workers.dev</text>
+    <text class="t" x="258" y="342" font-size="13" fill="#6e7681">sistemacreditotech.amazonasstays.workers.dev</text>
   </g>
 </svg>
