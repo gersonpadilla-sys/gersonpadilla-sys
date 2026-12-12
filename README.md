@@ -22,6 +22,7 @@ Sistemas completos que diseñé y desarrollé, publicados y funcionando. Haz cli
   <a href="https://sistemacreditotech.amazonasstays.workers.dev"><img src="./assets/proyecto-voltra.svg" alt="VOLTRA — Tienda online y CRM de créditos para celulares y laptops en Perú. Next.js, TypeScript, Prisma, PostgreSQL y Cloudflare." width="49%"></a>
   <a href="https://sistema-vestidos.pages.dev"><img src="./assets/proyecto-velura.svg" alt="Velura Atelier — Boutique de vestidos con probador virtual con IA. React, Vite, Supabase, MediaPipe y GSAP." width="49%"></a>
   <a href="https://amazonas-stays.amazonasstays.workers.dev"><img src="./assets/proyecto-amazonas.svg" alt="AMAZONAS STAYS — Plataforma de reservas de hoteles y experiencias en Amazonas, Perú. JavaScript, Cloudflare Workers, Neon (PostgreSQL) y R2." width="49%"></a>
+  <a href="https://sistema-gasolineras.pages.dev"><img src="./assets/proyecto-gasolineras.svg" alt="Sistema para Grifos — Sitio web y ERP de marca blanca para estaciones de servicio en Perú. JavaScript, Supabase, PostgreSQL y Cloudflare Pages." width="49%"></a>
 </p>
 
 <table>
@@ -36,9 +37,13 @@ Sistemas completos que diseñé y desarrollé, publicados y funcionando. Haz cli
     </td>
   </tr>
   <tr>
-    <td colspan="2" valign="top">
+    <td width="50%" valign="top">
       <b>🌿 AMAZONAS STAYS</b> · <a href="https://amazonas-stays.amazonasstays.workers.dev">amazonas-stays.amazonasstays.workers.dev</a><br><br>
       Plataforma de reservas de hoteles y experiencias en Amazonas. El huésped elige su habitación, la unidad queda bloqueada mientras paga en línea y consulta su reserva con un código, sin crear cuenta. Cada alojamiento tiene recorrido 360° y plano 3D. El hotel gestiona tarifas por temporada, inventario, fotos, promociones, opiniones y su equipo con permisos por rol, y la administración general controla comisiones, reembolsos y auditoría. Los paneles se pueden probar en una <a href="https://amazonas-stays.amazonasstays.workers.dev/demo">demo aislada</a>.
+    </td>
+    <td width="50%" valign="top">
+      <b>⛽ Sistema para Grifos</b> · <a href="https://sistema-gasolineras.pages.dev">sistema-gasolineras.pages.dev</a><br><br>
+      Sitio web y ERP de <b>marca blanca</b> para estaciones de servicio: el nombre, el logo y los colores salen de la configuración, y la demo usa la marca Gasolinera Amazonas. El ERP cubre playa, turnos, caja, comprobantes, inventario de tanques con telemedición, los registros para Osinergmin (SCOP, FISE, Facilito), flotas con vales QR, planilla con CTS, gratificaciones y liquidaciones, seguridad, ambiente y fidelización. Todo se sincroniza con una base central con permisos por rol y por grifo, y tiene tema claro u oscuro. El panel se prueba en <a href="https://sistema-gasolineras.pages.dev/sistema/">sistema-gasolineras.pages.dev/sistema</a>.
     </td>
   </tr>
 </table>
