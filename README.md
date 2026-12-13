@@ -23,6 +23,7 @@ Sistemas completos que diseñé y desarrollé, publicados y funcionando. Haz cli
   <a href="https://sistema-vestidos.pages.dev"><img src="./assets/proyecto-velura.svg" alt="Velura Atelier — Boutique de vestidos con probador virtual con IA. React, Vite, Supabase, MediaPipe y GSAP." width="49%"></a>
   <a href="https://amazonas-stays.amazonasstays.workers.dev"><img src="./assets/proyecto-amazonas.svg" alt="AMAZONAS STAYS — Plataforma de reservas de hoteles y experiencias en Amazonas, Perú. JavaScript, Cloudflare Workers, Neon (PostgreSQL) y R2." width="49%"></a>
   <a href="https://sistema-gasolineras.pages.dev"><img src="./assets/proyecto-gasolineras.svg" alt="Sistema para Grifos — Sitio web y ERP de marca blanca para estaciones de servicio en Perú. JavaScript, Supabase, PostgreSQL y Cloudflare Pages." width="49%"></a>
+  <a href="https://systemgym.pages.dev"><img src="./assets/proyecto-ironpulse.svg" alt="IronPulse Gym — Sitio web y paneles de socio y administrador para gimnasios. JavaScript, Supabase, PostgreSQL y Cloudflare Pages." width="49%"></a>
 </p>
 
 <table>
@@ -45,6 +46,13 @@ Sistemas completos que diseñé y desarrollé, publicados y funcionando. Haz cli
       <b>⛽ Sistema para Grifos</b> · <a href="https://sistema-gasolineras.pages.dev">sistema-gasolineras.pages.dev</a><br><br>
       Sitio web y ERP de <b>marca blanca</b> para estaciones de servicio: el nombre, el logo y los colores salen de la configuración, y la demo usa la marca Gasolinera Amazonas. El ERP cubre playa, turnos, caja, comprobantes, inventario de tanques con telemedición, los registros para Osinergmin (SCOP, FISE, Facilito), flotas con vales QR, planilla con CTS, gratificaciones y liquidaciones, seguridad, ambiente y fidelización. Todo se sincroniza con una base central con permisos por rol y por grifo, y tiene tema claro u oscuro. El panel se prueba en <a href="https://sistema-gasolineras.pages.dev/sistema/">sistema-gasolineras.pages.dev/sistema</a>.
     </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <b>🏋️ IronPulse Gym</b> · <a href="https://systemgym.pages.dev">systemgym.pages.dev</a><br><br>
+      Sitio de venta y sistema de gestión para gimnasios. El socio reserva clases con cupo, agenda citas con coaches, renueva o cambia su plan, compra en la tienda, entra con su QR y sigue su rutina, nutrición y progreso. El administrador gestiona socios, pagos, accesos, clases, prospectos, campañas, equipos, tareas y mensajes en tiempo real. Todo se guarda en Supabase con seguridad por rol, y los paneles se pueden probar en una <a href="https://systemgym.pages.dev/panel/login">demo sin cuenta</a>.
+    </td>
+    <td width="50%" valign="top"></td>
   </tr>
 </table>
 
