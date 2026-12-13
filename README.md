@@ -24,6 +24,7 @@ Sistemas completos que diseñé y desarrollé, publicados y funcionando. Haz cli
   <a href="https://amazonas-stays.amazonasstays.workers.dev"><img src="./assets/proyecto-amazonas.svg" alt="AMAZONAS STAYS — Plataforma de reservas de hoteles y experiencias en Amazonas, Perú. JavaScript, Cloudflare Workers, Neon (PostgreSQL) y R2." width="49%"></a>
   <a href="https://sistema-gasolineras.pages.dev"><img src="./assets/proyecto-gasolineras.svg" alt="Sistema para Grifos — Sitio web y ERP de marca blanca para estaciones de servicio en Perú. JavaScript, Supabase, PostgreSQL y Cloudflare Pages." width="49%"></a>
   <a href="https://systemgym.pages.dev"><img src="./assets/proyecto-ironpulse.svg" alt="IronPulse Gym — Sitio web y paneles de socio y administrador para gimnasios. JavaScript, Supabase, PostgreSQL y Cloudflare Pages." width="49%"></a>
+  <a href="https://systemclothingstore.pages.dev"><img src="./assets/proyecto-vault.svg" alt="VAULT Private Club — Tienda de streetwear de lujo con paneles de cliente y administrador. JavaScript, Three.js, Cloudflare Pages, Neon y PostgreSQL." width="49%"></a>
 </p>
 
 <table>
@@ -52,7 +53,10 @@ Sistemas completos que diseñé y desarrollé, publicados y funcionando. Haz cli
       <b>🏋️ IronPulse Gym</b> · <a href="https://systemgym.pages.dev">systemgym.pages.dev</a><br><br>
       Sitio de venta y sistema de gestión para gimnasios. El socio reserva clases con cupo, agenda citas con coaches, renueva o cambia su plan, compra en la tienda, entra con su QR y sigue su rutina, nutrición y progreso. El administrador gestiona socios, pagos, accesos, clases, prospectos, campañas, equipos, tareas y mensajes en tiempo real. Todo se guarda en Supabase con seguridad por rol, y los paneles se pueden probar en una <a href="https://systemgym.pages.dev/panel/login">demo sin cuenta</a>.
     </td>
-    <td width="50%" valign="top"></td>
+    <td width="50%" valign="top">
+      <b>🖤 VAULT Private Club</b> · <a href="https://systemclothingstore.pages.dev">systemclothingstore.pages.dev</a><br><br>
+      Tienda de streetwear de lujo en español e inglés, con precios en dólares o soles y siete paletas de color en tema claro u oscuro. Las prendas se ven en 3D y el atelier permite diseñar una pieza propia. El cliente sigue sus pedidos, direcciones, favoritos y puntos de membresía. El administrador gestiona pedidos, catálogo y stock, cupones, contenido, ajustes, equipo y permisos por rol. Una API propia en Cloudflare conecta todo con una base de 53 tablas en Neon. Los paneles se prueban en el <a href="https://systemclothingstore.pages.dev/login.html">acceso</a> con las cuentas demo <code>admin@vault.club</code> o <code>valentina.rios@vault.club</code> (contraseña <code>demo1234</code>): ven datos reales, pero sus cambios no se guardan.
+    </td>
   </tr>
 </table>
 
